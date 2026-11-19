@@ -1,16 +1,17 @@
-## Hi there 👋
+### Halo, saya Melati Nursyamsiah 👋
 
-<!--
-**melatinursyamsiah/melatinursyamsiah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saya memiliki minat dan keahlian di bidang **Teknik Elektronika Industri**, khususnya pada pengembangan sistem tertanam (*embedded systems*), otomasi industri (PLC), dan perancangan perangkat keras (*hardware*).
 
-Here are some ideas to get you started:
+#### 🛠️ Keahlian & Perangkat Lunak
+* **Mikrokontroler & Pemrograman:** ESP32, Arduino, STM32, Bahasa C/C++, MicroPython
+* **Otomasi Industri:** Pemrograman PLC (Ladder Logic), HMI, Sistem Kontrol Motor
+* **Desain Elektronika:** Perancangan Skematik & Layout PCB (KiCad / Eagle), Simulasi Rangkaian
+* **Protokol & IoT:** Modbus RTU/TCP, MQTT, Monitoring Sensor Industri
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 Proyek Unggulan
+*(Segera hadir - sedang dalam tahap dokumentasi)*
+
+#### 📫 Kontak
+* **LinkedIn:** [Masukkan link LinkedIn Anda di sini]
+* **Email:** [Masukkan email aktif Anda di sini]
+
