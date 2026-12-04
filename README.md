@@ -12,6 +12,6 @@ Saya memiliki minat dan keahlian di bidang **Teknik Elektronika Industri**, khus
 *(Segera hadir - sedang dalam tahap dokumentasi)*
 
 #### 📫 Kontak
-* **LinkedIn:** [Masukkan link LinkedIn Anda di sini]
-* **Email:** [Masukkan email aktif Anda di sini]
+* **LinkedIn:** https://www.linkedin.com/in/melati-nursyamsiah
+* **Email:** melatinursyamsiah7@gmail.com
 
