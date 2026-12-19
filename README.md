@@ -1,17 +1,22 @@
-### Halo, saya Melati Nursyamsiah 👋
+### Hi, I'm Melati Nursyamsiah 👋
+**Hardware & Embedded Systems Developer | Prototyping & R&D Engineer**
 
-Saya memiliki minat dan keahlian di bidang **Teknik Elektronika Industri**, khususnya pada pengembangan sistem tertanam (*embedded systems*), otomasi industri (PLC), dan perancangan perangkat keras (*hardware*).
+I specialize in taking embedded systems from initial concept to validated hardware prototypes—covering schematic capture, PCB layout, low-level firmware development, sensor integration, and wireless connectivity.
 
-#### 🛠️ Keahlian & Perangkat Lunak
-* **Mikrokontroler & Pemrograman:** ESP32, Arduino, STM32, Bahasa C/C++, MicroPython
-* **Otomasi Industri:** Pemrograman PLC (Ladder Logic), HMI, Sistem Kontrol Motor
-* **Desain Elektronika:** Perancangan Skematik & Layout PCB (KiCad / Eagle), Simulasi Rangkaian
-* **Protokol & IoT:** Modbus RTU/TCP, MQTT, Monitoring Sensor Industri
+---
 
-#### 📌 Proyek Unggulan
-*(Segera hadir - sedang dalam tahap dokumentasi)*
+#### 🛠️ Tech Stack & Core Competencies
+* **Microcontrollers & SoCs:** STM32 (ARM Cortex-M), ESP32, Nordic nRF52, Raspberry Pi / Embedded Linux
+* **Languages & Firmware:** C, C++, Embedded Rust, Python, FreeRTOS, Zephyr RTOS
+* **Protocols & Connectivity:** I2C, SPI, UART, CAN Bus, Modbus, BLE, LoRaWAN, MQTT
+* **Hardware & EDA Tools:** KiCad, Altium Designer, EasyEDA, LTSpice
+* **Lab & Debugging:** Oscilloscope, Logic Analyzer (Saleae), JTAG/SWD, Multimeter, SMD Soldering/Rework
 
-#### 📫 Kontak
-* **LinkedIn:** https://www.linkedin.com/in/melati-nursyamsiah
-* **Email:** melatinursyamsiah7@gmail.com
+#### 🔬 Current R&D Focus
+- Architecting ultra-low-power firmware for battery-operated IoT edge devices.
+- Designing multi-layer PCBs with a strong focus on signal integrity, power distribution, and EMI/EMC compliance.
 
+#### 📫 Let's Connect
+- **LinkedIn:** https://www.linkedin.com/in/melati-nursyamsiah
+- **Email:** melatinursyamsiah7@gmail.com
+- **Portfolio / Website:** [https://your-portfolio.com](https://your-portfolio.com)
